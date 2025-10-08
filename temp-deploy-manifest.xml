@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+    <types>
+        <members>Account.Account_Layout</members>
+        <members>Account.Partner_Account_Layout</members>
+        <name>CompactLayout</name>
+    </types>
+    <types>
+        <members>Account</members>
+        <name>CustomObject</name>
+    </types>
+    <types>
+        <members>SDO_Account_Default</members>
+        <name>FlexiPage</name>
+    </types>
+    <types>
+        <members>Account.AllAccounts</members>
+        <members>Account.MyAccounts</members>
+        <members>Account.NewThisWeek</members>
+        <members>Account.SDO_All_Company_Accounts</members>
+        <members>Account.SDO_All_Enterprise_Accounts</members>
+        <members>Account.SDO_All_Partner_Accounts</members>
+        <members>Account.SDO_All_Person_Accounts</members>
+        <name>ListView</name>
+    </types>
+    <types>
+        <members>Sales_Custom_Field_Access</members>
+        <name>PermissionSet</name>
+    </types>
+    <types>
+        <members>Account.Business_Account</members>
+        <members>Account.SDO_Account_Partner</members>
+        <members>Account.SDO_Account_Simple</members>
+        <name>RecordType</name>
+    </types>
+    <version>64.0</version>
+</Package>
